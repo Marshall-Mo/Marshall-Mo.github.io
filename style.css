@@ -41,7 +41,7 @@ p { margin: 0 0 1rem; }
 .lead { font-size: 1.08rem; }
 a { color: var(--accent); }
 ol.papers { list-style: none; padding: 0; margin: 0; counter-reset: paper; }
-ol.papers[start="5"] { counter-reset: paper 4; }
+ol.papers[start="6"] { counter-reset: paper 5; }
 ol.papers li {
   counter-increment: paper;
   position: relative;
